@@ -190,3 +190,47 @@ export const projectTracks: {value: ProjectTrack; label: string}[] = [
   {value: 'trading', label: 'Trading systems'},
   {value: 'ml', label: 'Machine learning'},
 ];
+
+export type Review = {
+  client: string;
+  month: string;
+  year: string;
+  project: string;
+  quote: string;
+};
+
+/** Verbatim client reviews. Source of truth: docs/ClientReviews.docx (not published). */
+export const reviews: Review[] = [
+  {
+    client: 'Aniruddha',
+    month: 'October',
+    year: '2026',
+    project: 'Use of AI in trading',
+    quote:
+      'Abhishek provided an excellent consultation. He communicated clearly, explained everything in detail, and offered practical, solution-oriented guidance. The session was very helpful, and I had a great experience working with him. I highly recommend his consultation services to other clients!',
+  },
+  {
+    client: 'Kevin',
+    month: 'February',
+    year: '2024',
+    project: 'Deployment of AI Agent Swarm',
+    quote:
+      'Abi is just amazing. Works hard, tries to understand you root issue, makes adjustments when things need improvement. What can I say? It\u2019s been wonderful to work with you. Thank you sir!',
+  },
+  {
+    client: 'Pedro',
+    month: 'December',
+    year: '2022',
+    project: 'Development and Deployment of Machine learning model',
+    quote:
+      'abhishek is awesome! i initially hired him to build an ml model for predicting btc prices. he delivered great quality code and was always on time with his deliverables. i would gladly hire him again.',
+  },
+  {
+    client: 'Pedro',
+    month: 'October',
+    year: '2021',
+    project: 'Trading Methodologies Upgradation',
+    quote:
+      "Excellent Work, Great communication, 5-star perfect work like every time. He somehow finds ways to provide even better solutions than initially planned and that's the best part of availing his services",
+  },
+];

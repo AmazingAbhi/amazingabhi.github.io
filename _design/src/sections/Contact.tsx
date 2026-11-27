@@ -24,7 +24,7 @@ export function Contact({sectionRef}: {sectionRef?: Ref<HTMLDivElement>}) {
           }}>
           <Grid columns={{minWidth: 320, repeat: 'fit'}} gap={8} align="center">
             <VStack gap={4}>
-              <Eyebrow index="04">Contact</Eyebrow>
+              <Eyebrow index="05">Contact</Eyebrow>
               <Heading level={2} textWrap="balance">
                 Bring me the part that has to work in production.
               </Heading>

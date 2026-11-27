@@ -8,6 +8,7 @@ import {Hero} from './sections/Hero';
 import {About} from './sections/About';
 import {Experience} from './sections/Experience';
 import {Projects} from './sections/Projects';
+import {Recommendations} from './sections/Recommendations';
 import {Contact} from './sections/Contact';
 import {useSectionNav} from './sections/useSectionNav';
 
@@ -46,6 +47,7 @@ export default function App() {
         <About sectionRef={refs.about} />
         <Experience sectionRef={refs.experience} />
         <Projects sectionRef={refs.work} />
+        <Recommendations sectionRef={refs.reviews} />
         <Contact sectionRef={refs.contact} />
         <Footer onContact={() => scrollTo('contact')} />
       </VStack>

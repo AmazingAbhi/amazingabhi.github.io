@@ -1,3 +1,7 @@
 /archive/
 _design/node_modules
 _design/dist
+
+# Client material — kept local, never published
+docs/ClientReviews.docx
+docs/~$*

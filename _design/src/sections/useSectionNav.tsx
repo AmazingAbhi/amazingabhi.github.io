@@ -11,9 +11,10 @@ export function useSectionNav() {
   const about = useRef<HTMLDivElement | null>(null);
   const experience = useRef<HTMLDivElement | null>(null);
   const work = useRef<HTMLDivElement | null>(null);
+  const reviews = useRef<HTMLDivElement | null>(null);
   const contact = useRef<HTMLDivElement | null>(null);
 
-  const refs = {about, experience, work, contact};
+  const refs = {about, experience, work, reviews, contact};
 
   const scrollTo = useCallback((id: keyof typeof refs) => {
     const node = refs[id].current;
