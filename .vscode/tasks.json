@@ -1,0 +1,108 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Site: dev server",
+      "detail": "Vite dev server for _design on http://localhost:5173",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": {
+        "cwd": "${workspaceFolder}/_design"
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "vite",
+        "pattern": {
+          "regexp": "^$"
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "VITE v",
+          "endsPattern": "ready in"
+        }
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "group": "site",
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Site: publish (build → repo root)",
+      "detail": "Type-check, build, then copy dist/ to the repo root that Pages serves",
+      "type": "shell",
+      "command": "npm run publish:site",
+      "options": {
+        "cwd": "${workspaceFolder}/_design"
+      },
+      "problemMatcher": ["$tsc"],
+      "group": "build",
+      "presentation": {
+        "group": "site",
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Site: check (Astryx doctor)",
+      "detail": "Runs the Astryx doctor over the source and the built output",
+      "type": "shell",
+      "command": "npm run astryx -- doctor --built src && npm run astryx -- doctor --built dist",
+      "options": {
+        "cwd": "${workspaceFolder}/_design"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "group": "site",
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Site: screenshots (QA)",
+      "detail": "Puppeteer pass: light/dark × desktop/mobile shots and layout probes. Serves the repo root first if needed.",
+      "type": "shell",
+      "command": "node qa/shoot.mjs http://127.0.0.1:8099/",
+      "options": {
+        "cwd": "${workspaceFolder}/_design"
+      },
+      "dependsOn": "Site: serve repo root",
+      "problemMatcher": [],
+      "presentation": {
+        "group": "site",
+        "reveal": "always",
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "Site: serve repo root",
+      "detail": "Static server on http://127.0.0.1:8099 for the published files",
+      "type": "shell",
+      "command": "python -m http.server 8099 --bind 127.0.0.1",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "http-server",
+        "pattern": {
+          "regexp": "^$"
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "Serving HTTP on",
+          "endsPattern": "Serving HTTP on"
+        }
+      },
+      "presentation": {
+        "group": "site",
+        "reveal": "silent",
+        "panel": "dedicated"
+      }
+    }
+  ]
+}

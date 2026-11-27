@@ -14,12 +14,18 @@ source design system (React 19 + StyleX, pre-built CSS, tokens).
 ```bash
 cd _design
 npm install
-npm run build          # type-check + build to _design/dist
-cd ..
-cp -r _design/dist/assets ./assets
-cp _design/dist/index.html ./index.html
-cp _design/dist/portrait.jpg _design/dist/favicon.ico ./
+npm run publish:site   # type-check, build, copy dist/ to the repo root
 ```
+
+In VS Code: **Terminal → Run Task** (or `Ctrl+Shift+B` for the default).
+
+| Task | What it does |
+| --- | --- |
+| `Site: dev server` | Vite on http://localhost:5173 (default build task) |
+| `Site: publish (build → repo root)` | `npm run publish:site` |
+| `Site: check (Astryx doctor)` | Astryx doctor over `src` and `dist` |
+| `Site: screenshots (QA)` | Puppeteer shots + layout probes; starts the static server first |
+| `Site: serve repo root` | `python -m http.server 8099` for the published files |
 
 Or run it live while editing:
 
