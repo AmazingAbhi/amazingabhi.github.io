@@ -55,7 +55,7 @@ export function About({sectionRef}: {sectionRef?: Ref<HTMLDivElement>}) {
           <VStack gap={5}>
             <HStack gap={3} align="center">
               <Avatar
-                src="/portrait.jpg"
+                src="/hero-portrait.jpg"
                 name="Abhishek Gupta"
                 alt="Abhishek Gupta"
                 size="lg"

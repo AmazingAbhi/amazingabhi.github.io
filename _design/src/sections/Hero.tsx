@@ -7,8 +7,7 @@ import {Card} from '@astryxdesign/core/Card';
 import {Icon} from '@astryxdesign/core/Icon';
 import {Calendar, Mail} from 'lucide-react';
 import type {Ref} from 'react';
-import {HeroArt} from '../components/HeroArt';
-import {identity, links} from '../data';
+import {credentials, identity, links} from '../data';
 
 export function Hero({sectionRef}: {sectionRef?: Ref<HTMLDivElement>}) {
   return (
@@ -32,8 +31,9 @@ export function Hero({sectionRef}: {sectionRef?: Ref<HTMLDivElement>}) {
           <VStack gap={5}>
             <HStack gap={3} align="center" wrap="wrap">
               <Badge label="Open to consulting" variant="green" />
+              <Badge label="SEBI-registered adviser" variant="neutral" />
               <Text type="code" color="secondary">
-                {identity.location} · {identity.timezone}
+                {identity.location}
               </Text>
             </HStack>
 
@@ -92,14 +92,50 @@ export function Hero({sectionRef}: {sectionRef?: Ref<HTMLDivElement>}) {
 
           <Card
             padding={0}
-            elevation="low"
+            elevation="med"
             style={{
               overflow: 'hidden',
-              aspectRatio: '5 / 4',
+              aspectRatio: '7 / 8',
               border: '1px solid var(--color-border)',
               background: 'var(--color-background-card)',
+              maxWidth: 400,
+              width: '100%',
+              marginInline: 'auto',
             }}>
-            <HeroArt />
+            <VStack gap={0} style={{height: '100%'}}>
+              <img
+                src="/hero-portrait.jpg"
+                alt="Abhishek Gupta"
+                width={640}
+                height={731}
+                style={{
+                  flex: 1,
+                  minHeight: 0,
+                  width: '100%',
+                  objectFit: 'cover',
+                  objectPosition: 'center 16%',
+                  display: 'block',
+                }}
+              />
+              <HStack
+                gap={2}
+                paddingBlock={3}
+                paddingInline={3}
+                justify="between"
+                align="center"
+                wrap="wrap"
+                style={{
+                  borderTop: '1px solid var(--color-border)',
+                  background: 'var(--color-background-muted)',
+                }}>
+                <Text type="code" size="xsm" color="secondary">
+                  {credentials.sebi.label}
+                </Text>
+                <Text type="code" size="xsm" color="accent">
+                  {credentials.sebi.number}
+                </Text>
+              </HStack>
+            </VStack>
           </Card>
         </Grid>
       </VStack>

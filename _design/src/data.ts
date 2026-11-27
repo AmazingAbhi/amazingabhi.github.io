@@ -11,6 +11,14 @@ export const identity = {
   timezone: 'IST · UTC+05:30',
 };
 
+export const credentials = {
+  sebi: {
+    label: 'SEBI Investment Adviser',
+    number: 'INA000022002',
+    body: 'Securities and Exchange Board of India',
+  },
+};
+
 export const links = {
   mailto: 'mailto:abhi555shek@gmail.com',
   email: 'abhi555shek@gmail.com',
@@ -28,6 +36,7 @@ export const facts: Fact[] = [
   {label: 'Focus', value: 'Options, volatility, systematic execution'},
   {label: 'Methods', value: 'Greeks, Monte Carlo, time series, ML'},
   {label: 'Stack', value: 'Python, SQL, NumPy, pandas, scikit-learn'},
+  {label: 'Registration', value: 'SEBI Investment Adviser · INA000022002'},
   {label: 'Based', value: 'New Delhi, India'},
 ];
 
@@ -112,6 +121,12 @@ export const education: Study[] = [
     qualification: 'B.Tech',
     school: 'Guru Gobind Singh Indraprastha University',
     detail: 'Delhi, India',
+  },
+  {
+    period: 'Certification',
+    qualification: 'SEBI Registered Investment Adviser',
+    school: 'Securities and Exchange Board of India',
+    detail: 'Registration no. INA000022002',
   },
   {
     period: 'Certification',

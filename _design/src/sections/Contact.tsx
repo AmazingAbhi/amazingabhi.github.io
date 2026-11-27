@@ -9,7 +9,7 @@ import {Calendar, Download, Mail} from 'lucide-react';
 import type {Ref} from 'react';
 import {Container, Eyebrow} from '../components/Container';
 import {GithubMark} from '../components/BrandIcons';
-import {identity, links} from '../data';
+import {credentials, identity, links} from '../data';
 
 export function Contact({sectionRef}: {sectionRef?: Ref<HTMLDivElement>}) {
   return (
@@ -39,6 +39,9 @@ export function Contact({sectionRef}: {sectionRef?: Ref<HTMLDivElement>}) {
                 </Link>
                 <Text type="supporting" color="secondary">
                   {identity.location} · {identity.timezone}
+                </Text>
+                <Text type="code" color="secondary">
+                  {credentials.sebi.label} · {credentials.sebi.number}
                 </Text>
               </VStack>
             </VStack>
