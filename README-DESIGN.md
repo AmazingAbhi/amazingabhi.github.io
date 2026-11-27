@@ -9,6 +9,19 @@ source design system (React 19 + StyleX, pre-built CSS, tokens).
 - **Source** — `_design/`. Vite + React + TypeScript, one theme in
   `src/theme.ts`, all copy in `src/data.ts`.
 
+## Requirements
+
+- **Node 18+** to run the site (`npm run dev`, `npm run build`) — the build uses
+  Vite 6 for exactly that reason.
+- **Node 22.13+** for the Astryx CLI (`npm run astryx`, used by the
+  "Site: check" task).
+
+This machine's default `node` is 20.11.1, which is below the Astryx CLI floor, so
+`.vscode/settings.json` puts the portable `%USERPROFILE%
+ode-v22.23.3` install
+first for this workspace's terminals. Delete that block once Node 22 is the
+machine default.
+
 ## Rebuilding
 
 ```bash
