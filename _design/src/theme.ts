@@ -27,6 +27,30 @@ export const siteTheme = defineTheme({
     },
   },
   radius: {base: 8, multiplier: 1.15},
+  adaptations: {
+    rules: [
+      {
+        when: {width: {below: 'md'}},
+        value: {
+          tokens: {
+            '--text-display-1-size': '40px',
+            '--text-heading-1-size': '34px',
+            '--text-heading-2-size': '24px',
+          },
+        },
+      },
+      {
+        when: {pointer: 'coarse'},
+        value: {
+          tokens: {
+            '--size-element-sm': '36px',
+            '--size-element-md': '40px',
+            '--size-element-lg': '48px',
+          },
+        },
+      },
+    ],
+  },
   tokens: {
     '--color-accent': ['#0E6B55', '#5BE0AC'],
     '--color-background-body': ['#FBFAF6', '#0A0D0C'],
