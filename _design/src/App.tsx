@@ -14,9 +14,8 @@ import {useSectionNav} from './sections/useSectionNav';
 
 type Mode = 'light' | 'dark';
 
-function initialMode(): Mode {
-  // Server-side / prerender: no window, so start from the static default.
-  if (typeof window === 'undefined') return 'light';
+/** The theme the visitor actually wants. Browser-only, so it runs after hydration. */
+function preferredMode(): Mode {
   const fromUrl = new URLSearchParams(window.location.search).get('mode');
   if (fromUrl === 'light' || fromUrl === 'dark') return fromUrl;
   const stored = window.localStorage.getItem('ag-theme');
@@ -27,8 +26,15 @@ function initialMode(): Mode {
 }
 
 export default function App() {
-  const [mode, setMode] = useState<Mode>(initialMode);
+  // Hydration must start from the same value the prerender used ('light');
+  // the visitor's real preference is applied in the effect below, otherwise
+  // React reports a hydration mismatch on the theme-dependent markup.
+  const [mode, setMode] = useState<Mode>('light');
   const {refs, scrollTo} = useSectionNav();
+
+  useEffect(() => {
+    setMode(preferredMode());
+  }, []);
 
   useEffect(() => {
     window.localStorage.setItem('ag-theme', mode);
