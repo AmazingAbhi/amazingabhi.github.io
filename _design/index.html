@@ -8,16 +8,29 @@
       name="description"
       content="Abhishek Gupta — independent quantitative trading and analytics consultant. Options and volatility strategies, automated execution, and machine learning in production. IIT Delhi MBA, WorldQuant MFE." />
     <meta name="author" content="Abhishek Gupta" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://amazingabhi.github.io/" />
     <meta name="theme-color" content="#FBFAF6" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0A0D0C" media="(prefers-color-scheme: dark)" />
 
     <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Abhishek Gupta" />
+    <meta property="og:locale" content="en_IN" />
     <meta property="og:title" content="Abhishek Gupta — Quantitative Trading & Analytics" />
     <meta
       property="og:description"
       content="Systematic trading systems, volatility research and the models that support them." />
     <meta property="og:url" content="https://amazingabhi.github.io/" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content="https://amazingabhi.github.io/hero-portrait.jpg" />
+    <meta property="og:image:alt" content="Portrait of Abhishek Gupta" />
+    <meta property="profile:first_name" content="Abhishek" />
+    <meta property="profile:last_name" content="Gupta" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Abhishek Gupta — Quantitative Trading & Analytics" />
+    <meta
+      name="twitter:description"
+      content="Systematic trading systems, volatility research and the models that support them." />
+    <meta name="twitter:image" content="https://amazingabhi.github.io/hero-portrait.jpg" />
 
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -45,28 +58,68 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Abhishek Gupta",
-        "jobTitle": "Quantitative Trading & Analytics Consultant",
-        "url": "https://amazingabhi.github.io/",
-        "email": "mailto:abhi555shek@gmail.com",
-        "address": {"@type": "PostalAddress", "addressLocality": "New Delhi", "addressCountry": "IN"},
-        "alumniOf": [
-          "Indian Institute of Technology, Delhi",
-          "WorldQuant University",
-          "Guru Gobind Singh Indraprastha University"
-        ],
-        "hasCredential": {
-          "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "license",
-          "name": "SEBI Registered Investment Adviser",
-          "identifier": "INA000022002",
-          "recognizedBy": {"@type": "Organization", "name": "Securities and Exchange Board of India"}
-        },
-        "sameAs": [
-          "https://github.com/AmazingAbhi",
-          "https://www.linkedin.com/in/abhishek-gupta-89102656/",
-          "https://medium.com/@abhi555shek"
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://amazingabhi.github.io/#person",
+            "name": "Abhishek Gupta",
+            "givenName": "Abhishek",
+            "familyName": "Gupta",
+            "jobTitle": "Quantitative Trading & Analytics Consultant",
+            "worksFor": { "@type": "Organization", "name": "Qligence Capital", "url": "https://amazingabhi.github.io/" },
+            "description": "Independent quantitative trading and analytics consultant working on systematic strategies, volatility research and machine learning in production. SEBI-registered investment adviser.",
+            "url": "https://amazingabhi.github.io/",
+            "image": "https://amazingabhi.github.io/hero-portrait.jpg",
+            "email": "mailto:abhi555shek@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "New Delhi",
+              "addressRegion": "Delhi",
+              "addressCountry": "IN"
+            },
+            "alumniOf": [
+              { "@type": "CollegeOrUniversity", "name": "Indian Institute of Technology, Delhi" },
+              { "@type": "CollegeOrUniversity", "name": "WorldQuant University" },
+              { "@type": "CollegeOrUniversity", "name": "Guru Gobind Singh Indraprastha University" }
+            ],
+            "knowsAbout": [
+              "Quantitative trading",
+              "Options and volatility strategies",
+              "Systematic trading systems",
+              "Algorithmic execution",
+              "Machine learning",
+              "Quantitative finance"
+            ],
+            "hasCredential": {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "license",
+              "name": "SEBI Registered Investment Adviser",
+              "identifier": "INA000022002",
+              "recognizedBy": { "@type": "Organization", "name": "Securities and Exchange Board of India" }
+            },
+            "sameAs": [
+              "https://github.com/AmazingAbhi",
+              "https://www.linkedin.com/in/abhishek-ria/",
+              "https://medium.com/@abhi555shek"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://amazingabhi.github.io/#website",
+            "url": "https://amazingabhi.github.io/",
+            "name": "Abhishek Gupta — Quantitative Trading & Analytics",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://amazingabhi.github.io/#person" }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://amazingabhi.github.io/#webpage",
+            "url": "https://amazingabhi.github.io/",
+            "name": "Abhishek Gupta — Quantitative Trading & Analytics",
+            "isPartOf": { "@id": "https://amazingabhi.github.io/#website" },
+            "mainEntity": { "@id": "https://amazingabhi.github.io/#person" },
+            "inLanguage": "en"
+          }
         ]
       }
     </script>

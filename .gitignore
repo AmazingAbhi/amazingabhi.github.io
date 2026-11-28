@@ -1,6 +1,7 @@
 /archive/
 _design/node_modules
 _design/dist
+_design/dist-ssr
 
 # Client material — kept local, never published
 docs/ClientReviews.docx

@@ -15,6 +15,8 @@ import {useSectionNav} from './sections/useSectionNav';
 type Mode = 'light' | 'dark';
 
 function initialMode(): Mode {
+  // Server-side / prerender: no window, so start from the static default.
+  if (typeof window === 'undefined') return 'light';
   const fromUrl = new URLSearchParams(window.location.search).get('mode');
   if (fromUrl === 'light' || fromUrl === 'dark') return fromUrl;
   const stored = window.localStorage.getItem('ag-theme');

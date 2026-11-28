@@ -24,7 +24,7 @@ export const links = {
   email: 'abhi555shek@gmail.com',
   calendly: 'https://calendly.com/abhi555shek',
   github: 'https://github.com/AmazingAbhi',
-  linkedin: 'https://www.linkedin.com/in/abhishek-gupta-89102656/',
+  linkedin: 'https://www.linkedin.com/in/abhishek-ria/',
   medium: 'https://medium.com/@abhi555shek',
   resume: '/static/documents/resume/Abhishek%20Gupta%20Resume.pdf',
   site: 'https://amazingabhi.github.io/',
